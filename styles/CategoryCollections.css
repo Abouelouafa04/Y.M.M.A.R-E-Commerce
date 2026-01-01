@@ -1,0 +1,40 @@
+/* CategoryCollections.css - grid + header styles matching the provided design */
+.category-collections { margin-top: 48px; }
+
+.collection { margin: 48px 0; }
+
+.collection-header { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:18px; }
+.collection-subtitle { font-size:12px; font-weight:700; color:#10b981; letter-spacing:0.08em; text-transform:uppercase; }
+.collection-title { font-size:32px; font-weight:800; color:#0f172a; margin:6px 0; }
+.collection-cta { display:inline-flex; align-items:center; gap:8px; color:#111827; text-decoration:none; background:#fff; border-radius:999px; padding:8px 14px; box-shadow:0 2px 6px rgba(2,6,23,0.04); font-weight:600; }
+.collection-cta svg { opacity:0.9; }
+
+.collection-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+
+@media (max-width: 1024px) {
+  .collection-grid { grid-template-columns:repeat(2,1fr); }
+}
+@media (max-width: 640px) {
+  .collection-grid { grid-template-columns:1fr; }
+}
+
+/* Skeleton for loading */
+.card-skeleton { height: 340px; background:linear-gradient(90deg,#f3f4f6,#f9fafb,#f3f4f6); border-radius:12px; box-shadow:0 8px 20px rgba(2,6,23,0.06); }
+
+/* Adjust ProductCard container so card uses full height and spacing like screenshot */
+.collection-item > * { height:100%; }
+
+/* small override to ensure product card looks like screenshot (light bg, rounded, drop shadow)
+   ProductCard already uses similar classes; these rules help enforce consistent spacing */
+.collection-item .product-card-wrapper, .collection-item .product-card {
+  background: #ffffff; border-radius: 14px; box-shadow: 0 10px 30px rgba(2,6,23,0.06); overflow:hidden; border:1px solid #f1f5f9;
+}
+
+/* price highlight */
+.collection-item .product-price { font-weight:800; font-size:18px; color:#0f172a; }
+
+/* small tag for discount */
+.collection-item .discount-badge { position:absolute; top:12px; left:12px; background:#ef4444; color:white; padding:6px 8px; border-radius:8px; font-size:12px; font-weight:700; }
+
+/* ensure heart / cart buttons sit in bottom-right like screenshot (ProductCard should already handle) */
+.collection-item .actions { position:absolute; right:12px; bottom:12px; }

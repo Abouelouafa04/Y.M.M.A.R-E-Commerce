@@ -1,0 +1,107 @@
+/* CategoryPage list/grid styles */
+
+/* Horizontal product list styles (kept for legacy/horizontal usage) */
+.horizontal-list {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding: 1rem 0 2rem 0;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+.horizontal-list::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-list::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+
+.product-item {
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  /* horizontal variant: two per view */
+  .product-item.horizontal {
+    flex: 0 0 calc((100% - 1.25rem) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  /* horizontal variant: four per view */
+  .product-item.horizontal {
+    flex: 0 0 calc((100% - (3 * 1.25rem)) / 4);
+  }
+}
+
+/* GRID layout: rows of 4 cards on desktop */
+.grid-list {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding: 1rem 0 2rem 0;
+}
+
+@media (min-width: 640px) {
+  .grid-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.skeleton-list .product-item .bg-gray-100 {
+  border-radius: 1rem;
+}
+/* Horizontal product list styles for CategoryPage */
+.horizontal-list {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding: 1rem 0 2rem 0;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  /* Show 4 items in view by using percentage basis */
+}
+
+.horizontal-list::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-list::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+
+.product-item {
+  /* Default: show 1 per view on very small screens */
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  /* show 2 items per view */
+  .product-item {
+    flex: 0 0 calc((100% - 1.25rem) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  /* show 4 items per view on desktop */
+  .product-item {
+    flex: 0 0 calc((100% - (3 * 1.25rem)) / 4);
+  }
+}
+
+/* remove fixed px rules to rely on percentage-based layout */
+
+.skeleton-list .product-item .bg-gray-100 {
+  border-radius: 1rem;
+}

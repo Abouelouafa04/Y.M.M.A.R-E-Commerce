@@ -1,0 +1,290 @@
+/* ExperienceSection.css - Styles personnalisés pour la section expérience */
+
+/* Section principale */
+.experience-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Conteneur grille */
+.experience-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Responsive mobile */
+@media (max-width: 1024px) {
+  .experience-container {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* Colonne gauche - Contenu */
+.experience-content h2 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 32px;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 768px) {
+  .experience-content h2 {
+    font-size: 2.5rem;
+  }
+}
+
+
+ .highlight {
+  color: #16a34a;
+  display: inline;
+}
+
+/* Description */
+.experience-content p {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.75;
+  margin-bottom: 48px;
+  max-width: 560px;
+}
+
+/* Liste des features */
+.experience-features {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Item feature */
+.feature-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+/* Icône checkmark */
+.feature-icon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  color: #16a34a;
+  margin-top: 2px;
+}
+
+/* Contenu feature */
+.feature-content h4 {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #111827;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.feature-content p {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Colonne droite - Images */
+.experience-images {
+  display: flex;
+  margin-top: 50%;
+  position: relative;
+  height: 100%;
+  width: 100%;
+  right: 50px;
+}
+
+@media (max-width: 768px) {
+  .experience-images {
+    min-height: 450px;
+  }
+}
+
+/* Image principale - Grande (top right) */
+.image-main {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 420px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border: 8px solid #ffffff;
+  z-index: 20;
+  background-color: #f3f4f6;
+}
+
+@media (max-width: 1024px) {
+  .image-main {
+    width: 300px;
+    height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-main {
+    width: 280px;
+    height: 360px;
+    top: 20px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Image principale - img */
+.image-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badge clients */
+.image-badge {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 8px 12px;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.image-badge p {
+  margin: 0;
+  padding: 0;
+}
+
+.image-badge .badge-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.image-badge .badge-desc {
+  font-size: 0.75rem;
+  color: #374151;
+  line-height: 1.2;
+}
+
+/* Image secondaire - Petite (bottom left) */
+.image-secondary {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 240px;
+  height: 208px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border: 8px solid #ffffff;
+  z-index: 10;
+  background-color: #f3f4f6;
+}
+
+@media (max-width: 1024px) {
+  .image-secondary {
+    width: 230px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-secondary {
+    width: 200px;
+    height: 170px;
+    bottom: auto;
+    top: 280px;
+    left: -20px;
+  }
+}
+
+/* Image secondaire - img */
+.image-secondary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Animations au survol */
+@media (hover: hover) {
+  .feature-item {
+    transition: transform 0.2s ease;
+  }
+
+  .feature-item:hover {
+    transform: translateX(4px);
+  }
+
+  .image-main img {
+    transition: transform 0.4s ease;
+  }
+
+  .image-main:hover img {
+    transform: scale(1.02);
+  }
+
+  .image-secondary img {
+    transition: transform 0.4s ease;
+  }
+
+  .image-secondary:hover img {
+    transform: scale(1.05);
+  }
+}
+
+/* Variante responsive plus agrésive pour très petit écran */
+@media (max-width: 640px) {
+  .experience-section {
+    padding: 60px 0;
+  }
+
+  .experience-container {
+    gap: 32px;
+  }
+
+  .experience-content h2 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+  }
+
+  .experience-content p {
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+  }
+
+  .experience-features {
+    gap: 20px;
+  }
+
+  .image-main {
+    width: 250px;
+    height: 320px;
+  }
+
+  .image-secondary {
+    width: 170px;
+    height: 140px;
+    top: 240px;
+  }
+}

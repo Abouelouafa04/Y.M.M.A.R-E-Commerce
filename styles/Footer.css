@@ -1,0 +1,91 @@
+/* Footer styles to match the provided design */
+.site-footer {
+  color: #6b7280; /* text-gray-600 */
+  font-family: inherit;
+}
+
+.site-footer .max-w-7xl {
+  max-width: 80rem;
+}
+
+.site-footer .mb-6 > svg {
+  height: 48px;
+}
+
+.site-footer h4 {
+  font-size: 16px;
+  color: #111827; /* text-gray-900 */
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.site-footer p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.site-footer a {
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #16a34a; /* green-600 */
+}
+
+.site-footer ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-footer .grid {
+  gap: 3rem;
+}
+
+.site-footer .copyright-bar {
+  background: #f8fafc; /* gray-50 */
+  border-top: 1px solid #f1f5f9; /* light border */
+}
+
+.site-footer .copyright-bar .max-w-7xl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer .copyright-bar p {
+  color: #9ca3af; /* muted gray */
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* Responsive tweaks to keep layout similar to the screenshot */
+@media (min-width: 768px) {
+  .site-footer .max-w-7xl {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .site-footer .col-span-1.md\:col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+}
+
+@media (max-width: 767px) {
+  .site-footer .max-w-7xl {
+    display: block;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .site-footer h4 {
+    margin-top: 1rem;
+  }
+}
