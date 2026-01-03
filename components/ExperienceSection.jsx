@@ -1,6 +1,7 @@
 import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import '../styles/ExperienceSection.css';
+import photos from './photos/acceuille.jpg'
 
 const ExperienceSection = () => {
   return (
@@ -43,7 +44,7 @@ const ExperienceSection = () => {
           {/*/} Image principale - Grande */}
           <div className="image-main">
             <img 
-              src="https://images.unsplash.com/photo-1595777707802-78ab81ef1722?auto=format&fit=crop&q=80&w=600&h=800" 
+              src={photos}
               alt="Femme fashion" 
             />
             {/*/} Badge White */}

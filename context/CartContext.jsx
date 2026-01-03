@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect } from 'React';
+import React, { createContext, useContext, useState, useEffect } from 'react';
 
 /**
  * @typedef {Object} CartContextType

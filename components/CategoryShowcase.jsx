@@ -1,40 +1,45 @@
 import React from 'react';
 import { ArrowRight, Smartphone, Shirt, Home, Sparkles, Activity } from 'lucide-react';
-
+import { Link } from 'react-router-dom';
+import electronique from './photos/electronique.jpg';
+import vetements from './photos/vetement.jpg';
+import sports from './photos/sports.jpg';
+import maison from './photos/maison.jpg';
+import beaute from './photos/Beaute.jpg';
 const CATEGORIES = [
   {
     id: 'electronics',
     title: 'Électronique',
     subtitle: 'High-Tech',
-    image: 'https://images.unsplash.com/photo-1498049860654-af5a11f56669?auto=format&fit=crop&q=80&w=600',
+    image: electronique,
     icon: Smartphone,
   },
   {
     id: 'fashion',
     title: 'Vêtements',
     subtitle: 'Tendances',
-    image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=600',
+    image: vetements,
     icon: Shirt,
   },
   {
     id: 'sports',
     title: 'Sports',
     subtitle: 'Performance',
-    image: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=600',
+    image: sports,
     icon: Activity,
   },
   {
     id: 'home',
     title: 'Maison',
     subtitle: 'Déco',
-    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4f9d?auto=format&fit=crop&q=80&w=600',
+    image: maison,
     icon: Home,
   },
   {
     id: 'beauty',
     title: 'Beauté',
     subtitle: 'Bien-être',
-    image: 'https://images.unsplash.com/photo-1612817288484-96916a081685?auto=format&fit=crop&q=80&w=600',
+    image: beaute,
     icon: Sparkles,
   }
 ];
@@ -55,8 +60,9 @@ const CategoryShowcase = () => {
 
         <div className="flex flex-wrap justify-center gap-x-8 gap-y-12 md:gap-x-12 lg:gap-x-16">
           {CATEGORIES.map((category) => (
-            <div 
+            <Link
               key={category.id}
+              to={`/category/${category.id}`}
               className="group cursor-pointer flex flex-col items-center"
             >
               <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-full p-[3px] bg-gradient-to-br from-gray-100 to-gray-200 group-hover:from-green-400 group-hover:to-emerald-600 transition-all duration-500 shadow-xl group-hover:shadow-2xl group-hover:shadow-green-200/50">
@@ -86,7 +92,7 @@ const CategoryShowcase = () => {
                    {category.subtitle}
                 </p>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>
